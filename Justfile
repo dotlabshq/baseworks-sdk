@@ -17,7 +17,7 @@ minor: verify build
     npm version minor --no-git-tag-version
 
 publish: verify build
-    npm publish --access public
+    pnpm publish --access public --no-git-checks
 
 release-patch:
     just patch

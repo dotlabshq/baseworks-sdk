@@ -1,13 +1,18 @@
 {
   "name": "@baseworks/sdk",
-  "version": "0.1.0",
-  "description": "Baseworks runtime binding surface — createEnv resolves capability services (foldbase, org, …) and driver bindings to typed clients. zod + fetch only.",
+  "version": "0.1.2",
+  "description": "Baseworks runtime binding surface \u2014 createEnv resolves capability services (foldbase, org, \u2026) and driver bindings to typed clients. zod + fetch only.",
   "type": "module",
-  "publishConfig": { "access": "public" },
+  "publishConfig": {
+    "access": "public"
+  },
   "exports": {
     ".": "./dist/index.js"
   },
-  "files": ["dist", "src"],
+  "files": [
+    "dist",
+    "src"
+  ],
   "scripts": {
     "build": "tsup",
     "typecheck": "tsc --noEmit",

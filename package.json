@@ -1,7 +1,11 @@
 {
   "name": "@baseworks/sdk",
   "version": "0.1.2",
-  "description": "Baseworks runtime binding surface \u2014 createEnv resolves capability services (foldbase, org, \u2026) and driver bindings to typed clients. zod + fetch only.",
+  "description": "Baseworks runtime binding surface — createEnv resolves capability services (foldbase, org, …) and driver bindings to typed clients. zod + fetch only.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dotlabshq/baseworks-sdk.git"
+  },
   "type": "module",
   "publishConfig": {
     "access": "public"
@@ -11,7 +15,9 @@
   },
   "files": [
     "dist",
-    "src"
+    "src",
+    "!src/__tests__",
+    "!src/**/*.test.ts"
   ],
   "scripts": {
     "build": "tsup",
